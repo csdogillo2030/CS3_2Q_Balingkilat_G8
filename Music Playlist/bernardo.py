@@ -1,3 +1,4 @@
+# Bernardo, Aeden Ysabel M.
 class Playlist:
     def __init__(self):
         self.songs = []
@@ -5,7 +6,7 @@ class Playlist:
     def add(self, song):
         self.songs.append(song)
     
-    def getByTitle(self, title):
+    def getBy(self, title):
         for song in self.songs:
             if song.title.lower() == title.lower():
                 return song
@@ -14,8 +15,8 @@ class Playlist:
     def getAll(self):
         return self.songs
     
-    def removeByTitle(self, title):
-        song_to_remove = self.getByTitle(title)
+    def removeBy(self, title):
+        song_to_remove = self.getBy(title)
         if song_to_remove:
             self.songs.remove(song_to_remove)
             return True
