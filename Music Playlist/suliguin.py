@@ -1,22 +1,11 @@
 # Suliguin, Jose Santiago T.
 
-class Playlist:
-    def __init__(self):
-        self.song = []
-    def add(self, song):
-        self.song.append(song)
-    def getByTitle(self, title):
-        for i in self.song:
-            if i.title == title:
-                return i
-    def getAll(self):
-        return self.song
-    def removeByTitle(self, title):
-        for i in self.song:
-            if i.title == title:
-                self.song.remove(i)
-                return True
-        else:
-            return False
-    def count(self):
-        return len(self.song)
+class Song:
+    def __init__(self, title, artist, album, duration, language):
+        self.title = title
+        self.artist = artist
+        self.album = album
+        self.duration = duration
+        self.language = language
+    def ___str__(self):
+        return f"Title: {self.title} \n Artist: {self.artist} \n Album: {self.album} \n Duration: {self.duration} \n Language: {self.language}"
