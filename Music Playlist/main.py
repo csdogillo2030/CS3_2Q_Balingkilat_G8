@@ -49,11 +49,11 @@ def main():
                     
         elif choice == "remove":
             remove_title = input("Enter song title: ")
-            if my_playlist.removeByTitle(remove_title):
+            if my_playlist.removeBy(remove_title):
                 print(f"{remove_title} has been removed from the playlist.")
                 
-            else:
-                print("Song not in playlist.")
+        else:
+            print("Song not in playlist.")
 
         elif choice == "count":
             print(f"Total Songs: {my_playlist.count()}")
@@ -65,5 +65,5 @@ def main():
         else:
             print("Invalid option.")
             
-        if __name__ == "__main__":
-            main()
+if __name__ == "__main__":
+    main()
