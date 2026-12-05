@@ -35,7 +35,7 @@ def main():
                 print(f"Language: {find_song.language}")
             
             else:
-                
+                print("Song not in playlist.")
         
         elif choice == "get all":
             all_songs = my_playlist.getAll()
@@ -51,10 +51,10 @@ def main():
             remove_title = input("Enter song title: ")
             if my_playlist.removeBy(remove_title):
                 print(f"{remove_title} has been removed from the playlist.")
+    
+            else:
+                 print("Song not in playlist.")
                 
-        else:
-            print("Song not in playlist.")
-
         elif choice == "count":
             print(f"Total Songs: {my_playlist.count()}")
                 
